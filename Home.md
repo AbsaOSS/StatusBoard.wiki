@@ -1,1 +1,1 @@
-Welcome to the StatusBoard wiki!
+Welcome to the status-board wiki!
